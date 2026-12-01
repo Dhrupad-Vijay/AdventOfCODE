@@ -12,7 +12,7 @@ My solutions for [Advent of Code 2026](https://adventofcode.com), written in Pyt
 
 | Day | Puzzle | Part 1 | Part 2 | Solution |
 | :---: | :--- | :---: | :---: | :--- |
-| 01 | Not Quite Lisp | ⭐ | ⭐ | [day1.py](./day1/day1.py) |
+| 01 | Dusty Shed | ⭐ | ⭐ | [day1.py](./day1/day1.py) |
 | 02 | [Day 2 Title](https://adventofcode.com/day/2) | ⬜ | ⬜ | — |
 | 03 | — | ⬜ | ⬜ | — |
 | 04 | — | ⬜ | ⬜ | — |
