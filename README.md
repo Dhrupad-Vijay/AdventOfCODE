@@ -13,7 +13,7 @@ My solutions for [Advent of Code 2026](https://adventofcode.com), written in Pyt
 | Day | Puzzle | Part 1 | Part 2 | Solution |
 | :---: | :--- | :---: | :---: | :--- |
 | 01 | Dusty Shed | ⭐ | ⭐ | [day1.py](./day1/day1.py) |
-| 02 | [Day 2 Title](https://adventofcode.com/day/2) | ⬜ | ⬜ | — |
+| 02 | Fulminating Farmland | ⭐ | ⭐ | [day2.py](./day2/day2.py) |
 | 03 | — | ⬜ | ⬜ | — |
 | 04 | — | ⬜ | ⬜ | — |
 | 05 | — | ⬜ | ⬜ | — |
@@ -25,7 +25,7 @@ My solutions for [Advent of Code 2026](https://adventofcode.com), written in Pyt
 | 11 | — | ⬜ | ⬜ | — |
 | 12 | — | ⬜ | ⬜ | — |
 
-## 🚀 Running Solutions
+## Running Solutions
 
 This project uses [uv](https://astral.sh) for dependency and environment management.
 
