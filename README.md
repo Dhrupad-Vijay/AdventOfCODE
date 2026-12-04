@@ -6,8 +6,6 @@
 
 My solutions for [Advent of Code 2026](https://adventofcode.com), written in Python
 
-> **Note:** Haven't included problem descriptions as requested on website.
-
 ## 📊 Progress Tracker
 
 | Day | Puzzle | Part 1 | Part 2 | Solution |
