@@ -29,7 +29,7 @@ This project uses [uv](https://astral.sh) for dependency and environment managem
 
 ```bash
 uv sync
-uv run day1/day1.py # and so on
+python day1/day1.py # and so on
 ```
 
 ## 📁 Project Structure
